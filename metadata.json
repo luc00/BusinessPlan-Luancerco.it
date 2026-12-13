@@ -1,0 +1,6 @@
+{
+  "name": "Vettore",
+  "description": "Osservatorio sulle tendenze di ricerca, nicchie emergenti in tempo reale e strategie personalizzate per creare un business con vantaggio competitivo concreto.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
